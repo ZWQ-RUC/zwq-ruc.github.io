@@ -1,0 +1,30 @@
+baseURL = "https://ZWQ-RUC.github.io/"
+locale = "zh-cn"
+title = "ZWQ Blog"
+
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+
+  [params.homeInfoParams]
+    Title = "ZWQ"
+    Content = "AI Research | Computer Vision | Machine Learning"
+
+[[menu.main]]
+name = "文章"
+url = "/posts/"
+weight = 1
+
+[[menu.main]]
+name = "项目"
+url = "/projects/"
+weight = 2
+
+[[menu.main]]
+name = "关于我"
+url = "/about/"
+weight = 3
